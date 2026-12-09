@@ -1,0 +1,10 @@
+{
+  "name": "chatroom-cf-hinas",
+  "version": "1.0.0",
+  "private": true,
+  "description": "chatroom-cf HiNAS 版：Node.js 直译自 KJGX66F/chatroom-cf（上游 52f34b7），本地文件存储，修掉明文房间密码与昵称认管理员两个问题",
+  "type": "commonjs",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "dependencies": { "ws": "^8.18.0" }
+}

@@ -1,0 +1,5 @@
+data/
+server.log
+server.pid
+node/
+node-v22.21.0-linux-armv7l.tar.xz
